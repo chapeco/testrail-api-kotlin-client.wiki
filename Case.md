@@ -31,27 +31,27 @@ A test case in TestRail consists of a description of the test's prerequisites, a
 
 ## Methods
 
-###GET Requests:
+### GET Requests:
 
 ---
 
-####1. getCase
+#### 1. getCase
 
-#####Description:
+##### Description:
 
 Returns an existing test case.
 
-#####Parameters:
+##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
 | caseId | Int | TODO | Yes |
 
-#####Returns:
+##### Returns:
 
 - [Case](#overview)
 
-#####Example:
+##### Example:
 
 ```
 val caseId = 1
@@ -60,13 +60,13 @@ val caseObject = Case().getCase(caseId)
 
 &nbsp;
 
-####2. getCases
+#### 2. getCases
 
-#####Description:
+##### Description:
 
 Returns a list of test cases for a test suite or specific section in a test suite.
 
-#####Parameters:
+##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
@@ -84,11 +84,11 @@ Returns a list of test cases for a test suite or specific section in a test suit
 | updatedBefore | Timestamp | TODO | No |
 | updatedBy | List\<Int\> | TODO | No |
 
-#####Returns:
+##### Returns:
 
 - [Case](#overview)
 
-#####Example:
+##### Example:
 
 ```
 val projectId = 1
