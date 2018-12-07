@@ -1,6 +1,6 @@
 <h2 id=overview>Overview</h2>
 
-TODO
+Category used to identify and describe the purpose of a particular test case 
 
 ## Fields
 
