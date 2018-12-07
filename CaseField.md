@@ -15,8 +15,8 @@ TODO
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| id | Int | TODO | TODO |
-| systemName | String | TODO | TODO |
+| id | Int | The unique ID of the case field | TODO |
+| systemName | String | The unique name of this field in the database. Should be all lower case, no spaces. Please note: this name cannot be changed later. | TODO |
 | entityId | Int | TODO | TODO |
 | typeId | Int | TODO | TODO |
 | locationId | Int | TODO | TODO |
