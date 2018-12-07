@@ -6,9 +6,9 @@ TODO
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| id | Int | TODO | TODO |
-| isDefault | Boolean | TODO | TODO |
-| name | String | TODO | TODO |
+| id | Int | The unique ID of the case type | getCaseTypes |
+| isDefault | Boolean | The is_default field is true for the default case type and false otherwise. | getCaseTypes |
+| name | String | Name of the case type | getCaseTypes |
 
 ## Methods
 
