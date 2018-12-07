@@ -118,11 +118,11 @@ Creates a new test case.
 
 ##### Required Parameters:
 
-[sectionId](#sectionId)
+- [sectionId](#sectionId)
 
 ##### Returns:
 
-[Case](#overview)
+- [Case](#overview)
 
 ##### Example:
 
@@ -142,11 +142,11 @@ Updates an existing test case (partial updates are supported, i.e. you can submi
 
 ##### Required Parameters:
 
-[caseId](#id)
+- [caseId](#id)
 
 ##### Returns:
 
-[Case](#overview)
+- [Case](#overview)
 
 ##### Example:
 
@@ -166,7 +166,7 @@ Deletes an existing test case.
 
 ##### Required Parameters:
 
-[caseId](#id)
+- [caseId](#id)
 
 ##### Example:
 
