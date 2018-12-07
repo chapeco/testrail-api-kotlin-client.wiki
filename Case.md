@@ -18,7 +18,7 @@ A test case in TestRail consists of a description of the test's prerequisites, a
 | createdBy | Int | The ID of the user who created the test case | getCase, getCases |
 | createdOn | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp">Timestamp</a> | The date/time when the test case was created (as UNIX timestamp) | getCase, getCases |
 | estimateForecast | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timespan">Timespan</a> | The estimate forecast, e.g. "30s" or "1m 45s" | getCase, getCases |
-| <div id=id>id</div> | Int | The unique ID of the test case | getCase, getCases |
+| <a name="id">id</a> | Int | The unique ID of the test case | getCase, getCases |
 | <div id=sectionId>sectionId</div> | Int | The ID of the section the test case belongs to | getCase, getCases, addCase |
 | suiteId | Int | The ID of the suite the test case belongs to | getCase, getCases |
 | updatedBy | Int | The ID of the user who last updated the test case | getCase, getCases |
