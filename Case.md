@@ -54,7 +54,7 @@ Returns an existing test case.
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-| caseId | Int | TODO | Yes |
+| caseId | Int | The unique ID of the test case | Yes |
 
 ##### Returns:
 
@@ -127,7 +127,11 @@ Creates a new test case.
 ##### Example:
 
 ```
-TODO
+val caseFoo = Case(
+        sectionId = 1,
+        title = "My Case"
+)
+caseFoo.addCase()
 ```
 
 #### 2. updateCase
@@ -147,7 +151,11 @@ Updates an existing test case (partial updates are supported, i.e. you can submi
 ##### Example:
 
 ```
-TODO
+val caseFoo = Case(
+        id = 1,
+        title = "My Updated Case"
+)
+caseFoo.updateCase()
 ```
 
 #### 3. deleteCase
@@ -163,5 +171,8 @@ Deletes an existing test case.
 ##### Example:
 
 ```
-TODO
+val caseFoo = Case(
+        id = 1
+)
+caseFoo.deleteCase()
 ```
