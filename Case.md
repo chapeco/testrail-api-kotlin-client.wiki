@@ -13,7 +13,7 @@ A test case in TestRail consists of a description of the test's prerequisites, a
 
 ## Fields
 
-| Name | Type | Description | Request Methods
+| Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
 | createdBy | Int | The ID of the user who created the test case | getCase, getCases |
 | createdOn | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp">Timestamp</a> | The date/time when the test case was created (as UNIX timestamp) | getCase, getCases |
