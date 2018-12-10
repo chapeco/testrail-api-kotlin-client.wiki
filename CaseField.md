@@ -25,13 +25,13 @@ TODO
 | isActive | Boolean | TODO | TODO |
 | statusId | Int | TODO | TODO |
 | isSystem | Boolean | TODO | TODO |
-| type | Type | TODO | TODO |
-| name | String | TODO | TODO |
-| label | String | TODO | TODO |
-| description | String | TODO | TODO |
-| includeAll | Boolean | TODO | TODO |
-| templateIds | List<Int\> | TODO | TODO |
-| configs | List<Config\> | TODO | TODO |
+| type | Type | The type identifier for the new custom field  | TODO |
+| name | String | The name for new the custom field | TODO |
+| label | String | The label for the new custom field | TODO |
+| description | String | The description for the new custom field | TODO |
+| includeAll | Boolean | Set flag to true if you want the new custom field included for all templates. Otherwise (false) specify the ID's of templates to be included as the next parameter (template_ids) | TODO |
+| templateIds | List<Int\> | ID's of templates new custom field will apply to if include_all is set to false | TODO |
+| configs | List<Config\> | An object wrapped in an array with two default keys, 'context' and 'options' | TODO |
 
 ## Methods
 
