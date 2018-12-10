@@ -2,4 +2,6 @@
 
 ## Fields
 
-## Methods
+| Name | Type | Description |
+| --- | --- | --- |
+| results | List<Result\> | TODO |
