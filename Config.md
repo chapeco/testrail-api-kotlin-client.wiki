@@ -7,5 +7,5 @@ A custom field can have different configurations and options per project which i
 | Name | Type | Description |
 | --- | --- | --- |
 | context | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Context">Context</a> | The context of the field configuration must either be global (is_global) or include the ID of the project in project_ids |
-| options | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Options">Options</a> | TODO |
-| id | String | TODO |
+| options | <a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Options">Options</a> | Options for custom field |
+| id | String | The unique ID of the Case Field |
