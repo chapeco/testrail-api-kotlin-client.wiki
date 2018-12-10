@@ -1,6 +1,8 @@
 <h2 id=overview>Overview</h2>
 
-TODO
+Options field for case fields object.
+
+Some custom field types have different options. “is_required” (boolean) is common for all fields. Most of the types have the option to set “default_value” with exception for types Multiselect, Milestone and Date, where this option is not allowed.
 
 ## Fields
 
