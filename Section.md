@@ -33,12 +33,13 @@ Returns an existing section.
 
 ##### Returns:
 
-- []()
+- [Section](#overview)
 
 ##### Example:
 
 ```
-
+val someSectionId = 1
+val sectionFoo = Section().getSection(someSectionId)
 ```
 
 &nbsp;
@@ -58,12 +59,13 @@ Returns a list of sections for a project and test suite.
 
 ##### Returns:
 
-- []()
+- List<<a href="#overview">Section</a>>
 
 ##### Example:
 
 ```
-
+val someProjectId = 1
+val sectionsListFoo = Section().getSections(someProjectId)
 ```
 
 &nbsp;
@@ -84,12 +86,15 @@ Creates a new section.
 
 ##### Returns:
 
-- []()
+- [Section](#overview)
 
 ##### Example:
 
 ```
-
+val someSection = Section(
+    projectId = 1
+)
+someSection.addSection()
 ```
 
 &nbsp;
@@ -106,7 +111,7 @@ Updates an existing section (partial updates are supported, i.e. you can submit 
 
 ##### Returns:
 
-- []()
+- [Section](#overview)
 
 ##### Example:
 
@@ -125,10 +130,6 @@ Deletes an existing section.
 ##### Required Parameters:
 
 - [sectionId](#sectionid)
-
-##### Returns:
-
-- []()
 
 ##### Example:
 
