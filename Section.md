@@ -4,14 +4,14 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| depth | Int | TODO | TODO |
-| displayOrder | Int | TODO | TODO |
-| id | Int | TODO | TODO |
-| projectId | Int | TODO | TODO |
-| description | String | TODO | TODO |
-| suiteId | Int | TODO | TODO |
-| parentId | Int | TODO | TODO |
-| name | String | TODO | TODO |
+| depth | Int | The level in the section hierarchy of the test suite | TODO |
+| displayOrder | Int | The order in the test suite | TODO |
+| id | Int | The unique ID of the section | TODO |
+| projectId | Int | The ID of the project the section is related to | TODO |
+| description | String | The description of the section (added with TestRail 4.0) | TODO |
+| suiteId | Int | The ID of the test suite this section belongs to | TODO |
+| parentId | Int | The ID of the parent section in the test suite | TODO |
+| name | String | The name of the section | TODO |
 
 ## Methods
 
@@ -23,13 +23,13 @@
 
 ##### Description:
 
-
+Returns an existing section.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| sectionId | Int | The ID of the section | Yes |
 
 ##### Returns:
 
@@ -47,13 +47,14 @@
 
 ##### Description:
 
-
+Returns a list of sections for a project and test suite.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| projectId | Int | The ID of the project | Yes |
+| suiteId | Int | The ID of the test suite | No (if the project is operating in single suite mode) |
 
 ##### Returns:
 
@@ -75,13 +76,15 @@
 
 ##### Description:
 
+Creates a new section.
+
 ##### Required Parameters:
 
-[]()
+- [projectId](#projectid)
 
 ##### Returns:
 
-[]()
+- []()
 
 ##### Example:
 
@@ -95,13 +98,15 @@
 
 ##### Description:
 
+Updates an existing section (partial updates are supported, i.e. you can submit and update specific fields only).
+
 ##### Required Parameters:
 
-[]()
+- [sectionId](#sectionid)
 
 ##### Returns:
 
-[]()
+- []()
 
 ##### Example:
 
@@ -115,13 +120,15 @@
 
 ##### Description:
 
+Deletes an existing section.
+
 ##### Required Parameters:
 
-[]()
+- [sectionId](#sectionid)
 
 ##### Returns:
 
-[]()
+- []()
 
 ##### Example:
 

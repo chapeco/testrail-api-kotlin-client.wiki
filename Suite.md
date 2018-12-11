@@ -4,15 +4,15 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| completedOn | Timestamp | TODO | TODO |
-| id | Int | TODO | TODO |
-| isBaseline | Boolean | TODO | TODO |
-| isCompleted | Boolean | TODO | TODO |
-| isMaster | Boolean | TODO | TODO |
-| projectId | Int | TODO | TODO |
-| url | String | TODO | TODO |
-| name | String | TODO | TODO |
-| description | String | TODO | TODO |
+| completedOn | Timestamp | The date/time when the test suite was closed (as UNIX timestamp) (added with TestRail 4.0) | TODO |
+| id | Int | The unique ID of the test suite | TODO |
+| isBaseline | Boolean | True if the test suite is a baseline test suite and false otherwise (added with TestRail 4.0) | TODO |
+| isCompleted | Boolean | True if the test suite is marked as completed/archived and false otherwise (added with TestRail 4.0) | TODO |
+| isMaster | Boolean | True if the test suite is a master test suite and false otherwise (added with TestRail 4.0) | TODO |
+| projectId | Int | The ID of the project this test suite belongs to | TODO |
+| url | String | The ID of the project this test suite belongs to | TODO |
+| name | String | The name of the test suite | TODO |
+| description | String | The description of the test suite | TODO |
 
 ## Methods
 
@@ -24,13 +24,13 @@
 
 ##### Description:
 
-
+Returns an existing test suite.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| suiteId | Int | The ID of the test suite | Yes |
 
 ##### Returns:
 
@@ -48,13 +48,13 @@
 
 ##### Description:
 
-
+Returns a list of test suites for a project.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| projectId | Int | The ID of the project | Yes |
 
 ##### Returns:
 
@@ -76,9 +76,11 @@
 
 ##### Description:
 
+Creates a new test suite.
+
 ##### Required Parameters:
 
-[]()
+- [projectId](#projectid)
 
 ##### Returns:
 
@@ -96,9 +98,11 @@
 
 ##### Description:
 
+Updates an existing test suite (partial updates are supported, i.e. you can submit and update specific fields only).
+
 ##### Required Parameters:
 
-[]()
+- [suiteId](#suiteid)
 
 ##### Returns:
 
@@ -116,9 +120,11 @@
 
 ##### Description:
 
+Deletes an existing test suite.
+
 ##### Required Parameters:
 
-[]()
+- [suiteId](#suiteid)
 
 ##### Returns:
 

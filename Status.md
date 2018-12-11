@@ -4,15 +4,15 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| colorBright | Long | TODO | TODO |
-| colorDark | Long | TODO | TODO |
-| colorMedium | Long | TODO | TODO |
-| id | Int | TODO | TODO |
+| colorBright | Long | RGB Integer for status color bright | TODO |
+| colorDark | Long | RGB Integer for status color dark | TODO |
+| colorMedium | Long | RGB Integer for status color medium | TODO |
+| id | Int | The unique ID of the status | TODO |
 | isFinal | Boolean | TODO | TODO |
 | isSystem | Boolean | TODO | TODO |
 | isUntested | Boolean | TODO | TODO |
-| label | String | TODO | TODO |
-| name | String | TODO | TODO |
+| label | String | The display name for the status | TODO |
+| name | String | The internal system name for the status | TODO |
 
 ## Methods
 
@@ -20,17 +20,11 @@
 
 ---
 
-#### getStatuses
+#### 1. getStatuses
 
 ##### Description:
 
-
-
-##### Parameters:
-
-| Name | Type | Description | Required |
-| --- | ---|  --- | --- |
-|  |  |  |  |
+Returns a list of available test statuses.
 
 ##### Returns:
 

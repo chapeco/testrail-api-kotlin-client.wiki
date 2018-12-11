@@ -6,10 +6,10 @@ TODO
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| email | String | TODO | TODO |
-| id | Int | TODO | TODO |
-| isActive | Boolean | TODO | TODO |
-| name | String | TODO | TODO |
+| email | String | The email address of the user as configured in TestRail | TODO |
+| id | Int | The unique ID of the user | TODO |
+| isActive | Boolean | True if the user is active and false otherwise | TODO |
+| name | String | The full name of the user | TODO |
 
 ## Methods
 
@@ -21,13 +21,13 @@ TODO
 
 ##### Description:
 
-
+Returns an existing user.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| userId | Int | The ID of the user | Yes |
 
 ##### Returns:
 
@@ -45,13 +45,13 @@ TODO
 
 ##### Description:
 
-
+Returns an existing user by his/her email address.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| email | String | The email address to get the user for | Yes |
 
 ##### Returns:
 
@@ -69,13 +69,7 @@ TODO
 
 ##### Description:
 
-
-
-##### Parameters:
-
-| Name | Type | Description | Required |
-| --- | ---|  --- | --- |
-|  |  |  |  |
+Returns a list of users.
 
 ##### Returns:
 
