@@ -4,14 +4,14 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| depth | Int | The level in the section hierarchy of the test suite | TODO |
-| displayOrder | Int | The order in the test suite | TODO |
-| id | Int | The unique ID of the section | TODO |
-| projectId | Int | The ID of the project the section is related to | TODO |
-| description | String | The description of the section (added with TestRail 4.0) | TODO |
-| suiteId | Int | The ID of the test suite this section belongs to | TODO |
-| parentId | Int | The ID of the parent section in the test suite | TODO |
-| name | String | The name of the section | TODO |
+| depth | Int | The level in the section hierarchy of the test suite | getSection, getSections |
+| displayOrder | Int | The order in the test suite | getSection, getSections |
+| id | Int | The unique ID of the section | getSection, getSections, updateSection, deleteSection |
+| projectId | Int | The ID of the project the section is related to | getSections, addSection |
+| description | String | The description of the section (added with TestRail 4.0) | getSection, getSections, addSection, updateSection |
+| suiteId | Int | The ID of the test suite this section belongs to | getSection, getSections, addSection |
+| parentId | Int | The ID of the parent section in the test suite | getSection, getSections, addSection |
+| name | String | The name of the section | getSection, getSections, addSection, updateSection |
 
 ## Methods
 
@@ -116,7 +116,11 @@ Updates an existing section (partial updates are supported, i.e. you can submit 
 ##### Example:
 
 ```
-
+val someSection = Section(
+    name = "API TEST Updated Section",
+    id = 1
+)
+someSection.updateSection()
 ```
 
 &nbsp;
@@ -134,7 +138,10 @@ Deletes an existing section.
 ##### Example:
 
 ```
-
+val someSection = Section(
+    id = 1
+)
+someSection.deleteSection()
 ```
 
 &nbsp;
