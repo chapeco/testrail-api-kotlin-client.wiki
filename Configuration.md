@@ -6,11 +6,11 @@ A configuration can be anything you need to test your project against, such as d
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| <div id=projectid>projectId</div> | Int | The ID of the project the configuration is associated with | TODO |
-| <div id=groupid>groupId</div> | Int | The ID of the configuration group the configuration is associated with | TODO |
-| configs | List<Configuration\> | List of configurations contained in a configuration group | TODO |
-| <div id=id>id</div> | Int | Unique ID of the configuration/configuration group | TODO |
-| <div id=name>name</div> | String | Name of the configuration/configuration group | TODO |
+| <div id=projectid>projectId</div> | Int | The ID of the project the configuration is associated with | getConfigs, addConfigGroup |
+| <div id=groupid>groupId</div> | Int | The ID of the configuration group the configuration is associated with | getConfigs, addConfig, updateConfigGroup, deleteConfigGroup |
+| configs | List<Configuration\> | List of configurations contained in a configuration group | getConfigs |
+| <div id=id>id</div> | Int | Unique ID of the configuration/configuration group | getConfigs, updateConfig, deleteConfig |
+| <div id=name>name</div> | String | Name of the configuration/configuration group | getConfigs, addConfigGroup, addConfig, updateConfigGroup, updateConfig |
 
 ## Methods
 
