@@ -8,8 +8,7 @@
 | blockedCount | Int | The amount of tests in the test plan marked as blocked | getPlan, getPlans |
 | completedOn | Timestamp | The date/time when the test plan was closed (as UNIX timestamp) | getPlan, getPlans |
 | createdBy | Int | The ID of the user who created the test plan | getPlan, getPlans |
-| createdOn | Timestamp | The date/time when the test plan was created (as UNIX timestamp)
- | getPlan, getPlans |
+| createdOn | Timestamp | The date/time when the test plan was created (as UNIX timestamp)| getPlan, getPlans |
 | customStatusCount1 | Int | The amount of tests in the test plan with the respective custom status | getPlan, getPlans |
 | customStatusCount2 | Int | The amount of tests in the test plan with the respective custom status | getPlan, getPlans |
 | customStatusCount3 | Int | The amount of tests in the test plan with the respective custom status | getPlan, getPlans |
