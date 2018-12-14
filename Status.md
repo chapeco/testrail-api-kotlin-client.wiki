@@ -4,15 +4,15 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| colorBright | Long | RGB Integer for status color bright | TODO |
-| colorDark | Long | RGB Integer for status color dark | TODO |
-| colorMedium | Long | RGB Integer for status color medium | TODO |
-| id | Int | The unique ID of the status | TODO |
-| isFinal | Boolean | TODO | TODO |
-| isSystem | Boolean | TODO | TODO |
-| isUntested | Boolean | TODO | TODO |
-| label | String | The display name for the status | TODO |
-| name | String | The internal system name for the status | TODO |
+| colorBright | Long | RGB Integer for status color bright | getStatuses |
+| colorDark | Long | RGB Integer for status color dark | getStatuses |
+| colorMedium | Long | RGB Integer for status color medium | getStatuses |
+| id | Int | The unique ID of the status | getStatuses |
+| isFinal | Boolean | TODO | getStatuses |
+| isSystem | Boolean | TODO | getStatuses |
+| isUntested | Boolean | TODO | getStatuses |
+| label | String | The display name for the status | getStatuses |
+| name | String | The internal system name for the status | getStatuses |
 
 ## Methods
 
@@ -28,12 +28,12 @@ Returns a list of available test statuses.
 
 ##### Returns:
 
-- []()
+- List<<a href='#overview'>Status</a>\>
 
 ##### Example:
 
 ```
-
+val someStatusesList = Status().getStatuses()
 ```
 
 &nbsp;
