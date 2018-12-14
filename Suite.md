@@ -4,15 +4,15 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| completedOn | Timestamp | The date/time when the test suite was closed (as UNIX timestamp) (added with TestRail 4.0) | TODO |
-| id | Int | The unique ID of the test suite | TODO |
-| isBaseline | Boolean | True if the test suite is a baseline test suite and false otherwise (added with TestRail 4.0) | TODO |
-| isCompleted | Boolean | True if the test suite is marked as completed/archived and false otherwise (added with TestRail 4.0) | TODO |
-| isMaster | Boolean | True if the test suite is a master test suite and false otherwise (added with TestRail 4.0) | TODO |
-| projectId | Int | The ID of the project this test suite belongs to | TODO |
-| url | String | The ID of the project this test suite belongs to | TODO |
-| name | String | The name of the test suite | TODO |
-| description | String | The description of the test suite | TODO |
+| completedOn | Timestamp | The date/time when the test suite was closed (as UNIX timestamp) (added with TestRail 4.0) | getSuite, getSuites |
+| id | Int | The unique ID of the test suite | getSuite, getSuites, updateSuite, deleteSuite |
+| isBaseline | Boolean | True if the test suite is a baseline test suite and false otherwise (added with TestRail 4.0) | getSuite, getSuites |
+| isCompleted | Boolean | True if the test suite is marked as completed/archived and false otherwise (added with TestRail 4.0) | getSuite, getSuites |
+| isMaster | Boolean | True if the test suite is a master test suite and false otherwise (added with TestRail 4.0) | getSuite, getSuites |
+| projectId | Int | The ID of the project this test suite belongs to | getSuite, getSuites, addSuite, updateSuite |
+| url | String | The ID of the project this test suite belongs to | getSuite, getSuites |
+| name | String | The name of the test suite | getSuite, getSuites, addSuite, updateSuite |
+| description | String | The description of the test suite | getSuite, getSuites, addSuite, updateSuite |
 
 ## Methods
 
@@ -34,12 +34,12 @@ Returns an existing test suite.
 
 ##### Returns:
 
-- []()
+- [Suite](#overview)
 
 ##### Example:
 
 ```
-
+val someSuite = Suite().getSuite(suiteId = 1)
 ```
 
 &nbsp;
@@ -58,12 +58,12 @@ Returns a list of test suites for a project.
 
 ##### Returns:
 
-- []()
+- List<<a href='#overview'>Suite</a>\>
 
 ##### Example:
 
 ```
-
+val someSuitesList = Suite().getSuites(projectId = 1)
 ```
 
 &nbsp;
@@ -81,15 +81,20 @@ Creates a new test suite.
 ##### Required Parameters:
 
 - [projectId](#projectid)
+- [name](#name)
 
 ##### Returns:
 
-[]()
+- [Suite](#overview)
 
 ##### Example:
 
 ```
-
+val someSuite = Suite(
+    projectId = 1,
+    name = "Some Suite Name"
+)
+someSuite.addSuite()
 ```
 
 &nbsp;
@@ -106,12 +111,16 @@ Updates an existing test suite (partial updates are supported, i.e. you can subm
 
 ##### Returns:
 
-[]()
+- [Suite](#overview)
 
 ##### Example:
 
 ```
-
+val someSuite = Suite(
+    suiteId = 1,
+    name = "Some Updated Suite Name"
+)
+someSuite.updateSuite()
 ```
 
 &nbsp;
@@ -128,12 +137,15 @@ Deletes an existing test suite.
 
 ##### Returns:
 
-[]()
+- [Suite](#overview)
 
 ##### Example:
 
 ```
-
+val someSuite = Suite(
+    suiteId = 1
+)
+someSuite.deleteSuite()
 ```
 
 &nbsp;
