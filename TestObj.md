@@ -4,27 +4,26 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| assignedToId | Int | The ID of the user the test is assigned to | TODO |
-| caseId | Int | The ID of the related test case | TODO |
-| estimate | Timespan | The estimate of the related test case, e.g. "30s" or "1m 45s" | TODO |
-| estimateForecast | Timespan | The estimate forecast of the related test case, e.g. "30s" or "1m 45s" | TODO |
-| id | Int | The unique ID of the test | TODO |
-| milestoneId | Int | The ID of the milestone that is linked to the test case
- | TODO |
-| priorityId | Int | The ID of the priority that is linked to the test case | TODO |
-| refs | String | A comma-separated list of references/requirements that are linked to the test case | TODO |
-| runId | Int | The ID of the test run the test belongs to | TODO |
-| statusId | Int | The ID of the current status of the test | TODO |
-| title | String | The title of the related test case | TODO |
-| typeId | Int | The ID of the test case type that is linked to the test case | TODO |
-| templateId | Int | The ID of the template (field layout) the test case uses (requires TestRail 5.2 or later) | TODO |
-| customAutomationType | String | TODO | TODO |
-| customExpected | String | TODO | TODO |
-| customPreconds | String | TODO | TODO |
-| customStepsSeparated | List<Step\> | TODO | TODO |
-| customSteps | String | TODO | TODO |
-| customMission | String | TODO | TODO |
-| customGoals | String | TODO | TODO |
+| assignedToId | Int | The ID of the user the test is assigned to | getTest, getTests |
+| caseId | Int | The ID of the related test case | getTest, getTests |
+| estimate | Timespan | The estimate of the related test case, e.g. "30s" or "1m 45s" | getTest, getTests |
+| estimateForecast | Timespan | The estimate forecast of the related test case, e.g. "30s" or "1m 45s" | getTest, getTests |
+| id | Int | The unique ID of the test | getTest, getTests |
+| milestoneId | Int | The ID of the milestone that is linked to the test case | getTest, getTests |
+| priorityId | Int | The ID of the priority that is linked to the test case | getTest, getTests |
+| refs | String | A comma-separated list of references/requirements that are linked to the test case | getTest, getTests |
+| runId | Int | The ID of the test run the test belongs to | getTest, getTests |
+| statusId | Int | The ID of the current status of the test | getTest, getTests |
+| title | String | The title of the related test case | getTest, getTests |
+| typeId | Int | The ID of the test case type that is linked to the test case | getTest, getTests |
+| templateId | Int | The ID of the template (field layout) the test case uses (requires TestRail 5.2 or later) | getTest, getTests |
+| customAutomationType | String | Custom field for synchronizing TestRail suites with Ranorex. <sup>[See more](https://www.ranorex.com/help/latest/interfaces-connectivity/testrail-integration/introduction/)</sup> | getTest, getTests |
+| customExpected | String | The expected result after executing the test case. | getTest, getTests |
+| customPreconds | String | The preconditions of this test case. Reference other test cases with [C#] (e.g. [C17]). | getTest, getTests |
+| customStepsSeparated <sup>[See more](http://docs.gurock.com/testrail-userguide/howto-fields)</sup> | List<Step\> | The required steps to execute the test case. | getTest, getTests |
+| customSteps | String | The required steps to execute the test case. | getTest, getTests |
+| customMission | String | A high-level overview of what to test and which areas to cover, usually just 1-2 sentences. | getTest, getTests |
+| customGoals | String | A detailed list of goals to cover as part of the exploratory sessions. | getTest, getTests |
 
 ## Methods
 
