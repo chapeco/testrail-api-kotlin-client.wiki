@@ -6,10 +6,10 @@ TODO
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| email | String | The email address of the user as configured in TestRail | TODO |
-| id | Int | The unique ID of the user | TODO |
-| isActive | Boolean | True if the user is active and false otherwise | TODO |
-| name | String | The full name of the user | TODO |
+| email | String | The email address of the user as configured in TestRail | getUser, getUserByEmail, getUsers |
+| id | Int | The unique ID of the user | getUser, getUserByEmail, getUsers |
+| isActive | Boolean | True if the user is active and false otherwise | getUser, getUserByEmail, getUsers |
+| name | String | The full name of the user | getUser, getUserByEmail, getUsers |
 
 ## Methods
 
@@ -31,12 +31,12 @@ Returns an existing user.
 
 ##### Returns:
 
-- []()
+- [User](#overview)
 
 ##### Example:
 
 ```
-
+val someUser = User().getUser(userId = 1)
 ```
 
 &nbsp;
@@ -55,12 +55,12 @@ Returns an existing user by his/her email address.
 
 ##### Returns:
 
-- []()
+- [User](#overview)
 
 ##### Example:
 
 ```
-
+val someUser = User().getUserByEmail(email = "somename@somedomain.com")
 ```
 
 &nbsp;
@@ -73,12 +73,12 @@ Returns a list of users.
 
 ##### Returns:
 
-- []()
+- List<<a href='#overview'>User</a>\>
 
 ##### Example:
 
 ```
-
+val someUsersList = User().getUsers()
 ```
 
 &nbsp;
