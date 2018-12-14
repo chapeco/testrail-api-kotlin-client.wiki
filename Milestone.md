@@ -4,19 +4,19 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| completedOn | Timestamp | TODO | TODO |
-| id | Int | TODO | TODO |
-| milestones | List<Milestone\> | TODO | TODO |
-| projectId | Int | TODO | TODO |
-| startedOn | Timestamp | TODO | TODO |
-| url | String | TODO | TODO |
-| name | String | TODO | TODO |
-| description | String | TODO | TODO |
-| dueOn | Timestamp | TODO | TODO |
-| parentId | Int | TODO | TODO |
-| startOn | Timestamp | TODO | TODO |
-| isCompleted | Boolean | TODO | TODO |
-| isStarted | Boolean | TODO | TODO |
+| completedOn | Timestamp | The date/time when the milestone was marked as completed (as UNIX timestamp) | getMilestone, getMilestones |
+| id | Int | The unique ID of the milestone | getMilestone, getMilestones, updateMilestone, deleteMilestone |
+| milestones | List<Milestone\> | The sub milestones that belong to the milestone (if any); only available with get_milestone (available since TestRail 5.3) | getMilestone, getMilestones |
+| projectId | Int | The ID of the project the milestone belongs to | getMilestone, getMilestones, addMilestone |
+| startedOn | Timestamp | The date/time when the milestone was started (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones |
+| url | String | The address/URL of the milestone in the user interface | getMilestone, getMilestones |
+| name | String | The name of the milestone | getMilestone, getMilestones, addMilestone |
+| description | String | The description of the milestone | getMilestone, getMilestones, addMilestone |
+| dueOn | Timestamp | The due date/time of the milestone (as UNIX timestamp) | getMilestone, getMilestones, addMilestone |
+| parentId | Int | The ID of the parent milestone the milestone belongs to (if any) (available since TestRail 5.3) | getMilestone, getMilestones, addMilestone, updateMilestone |
+| startOn | Timestamp | The scheduled start date/time of the milestone (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones, addMilestone, updateMilestone |
+| isCompleted | Boolean | True if the milestone is marked as completed and false otherwise | getMilestone, getMilestones, updateMilestone |
+| isStarted | Boolean | True if the milestone is marked as started and false otherwise (available since TestRail 5.3) | getMilestone, getMilestones, updateMilestone |
 
 ## Methods
 
@@ -28,13 +28,13 @@
 
 ##### Description:
 
-TODO
+Returns an existing milestone.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| milestoneId | Int | The unique ID of the milestone | Yes |
 
 ##### Returns:
 
@@ -43,7 +43,7 @@ TODO
 ##### Example:
 
 ```
-
+val someMilestone = Milestone().getMilestone(milestoneId = 1)
 ```
 
 &nbsp;
@@ -52,22 +52,24 @@ TODO
 
 ##### Description:
 
-
+Returns the list of milestones for a project.
 
 ##### Parameters:
 
 | Name | Type | Description | Required |
 | --- | ---|  --- | --- |
-|  |  |  |  |
+| projectId | Int | The ID of the project the milestone belongs to | Yes |
+| isCompleted | Boolean | True to return completed milestones only. False to return open (active/upcoming) milestones only (available since TestRail 4.0). | No |
+| isStarted | Boolean | True to return started milestones only. False to return upcoming milestones only (available since TestRail 5.3). | No |
 
 ##### Returns:
 
-- []()
+- List<<a href='#overview'>Milestone</a>\>
 
 ##### Example:
 
 ```
-
+val someMilestonesList = Milestone().getMilestones(projectId = 1)
 ```
 
 &nbsp;
@@ -80,18 +82,25 @@ TODO
 
 ##### Description:
 
+Creates a new milestone.
+
 ##### Required Parameters:
 
-[]()
+- [projectId](#projectid)
+- [name](#name)
 
 ##### Returns:
 
-[]()
+- [Milestone](#overview)
 
 ##### Example:
 
 ```
-
+val someMilestone = Milestone(
+    projectId = 1,
+    name = "Some Milestone Name"
+)
+someMilestone.addMilestone()
 ```
 
 &nbsp;
@@ -100,18 +109,24 @@ TODO
 
 ##### Description:
 
+Updates an existing milestone (partial updates are supported, i.e. you can submit and update specific fields only).
+
 ##### Required Parameters:
 
-[]()
+- [milestoneId](#id)
 
 ##### Returns:
 
-[]()
+- [Milestone](#overview)
 
 ##### Example:
 
 ```
-
+val someMilestone = Milestone(
+    id = 1,
+    name = "Some Updated Milestone Name"
+)
+someMilestone.updateMilestone()
 ```
 
 &nbsp;
@@ -120,18 +135,19 @@ TODO
 
 ##### Description:
 
+Deletes an existing milestone.
+
 ##### Required Parameters:
 
-[]()
-
-##### Returns:
-
-[]()
+- [milestoneId](#id)
 
 ##### Example:
 
 ```
-
+val someMilestone = Milestone(
+    id = 1
+)
+someMilestone.deleteMilestone()
 ```
 
 &nbsp;
