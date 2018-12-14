@@ -29,7 +29,7 @@ Returns an existing test suite.
 ##### Parameters:
 
 | Name | Type | Description | Required |
-| --- | ---|  --- | --- |
+| --- | --- | --- | --- |
 | suiteId | Int | The ID of the test suite | Yes |
 
 ##### Returns:
@@ -53,7 +53,7 @@ Returns a list of test suites for a project.
 ##### Parameters:
 
 | Name | Type | Description | Required |
-| --- | ---|  --- | --- |
+| --- | --- | --- | --- |
 | projectId | Int | The ID of the project | Yes |
 
 ##### Returns:
