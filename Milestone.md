@@ -4,17 +4,17 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| completedOn | Timestamp | The date/time when the milestone was marked as completed (as UNIX timestamp) | getMilestone, getMilestones |
+| completedOn | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp'>Timestamp</a> | The date/time when the milestone was marked as completed (as UNIX timestamp) | getMilestone, getMilestones |
 | id | Int | The unique ID of the milestone | getMilestone, getMilestones, updateMilestone, deleteMilestone |
-| milestones | List<Milestone\> | The sub milestones that belong to the milestone (if any); only available with get_milestone (available since TestRail 5.3) | getMilestone, getMilestones |
+| milestones | List<[Milestone](#overview)\> | The sub milestones that belong to the milestone (if any); only available with get_milestone (available since TestRail 5.3) | getMilestone, getMilestones |
 | projectId | Int | The ID of the project the milestone belongs to | getMilestone, getMilestones, addMilestone |
-| startedOn | Timestamp | The date/time when the milestone was started (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones |
+| startedOn | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp'>Timestamp</a> | The date/time when the milestone was started (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones |
 | url | String | The address/URL of the milestone in the user interface | getMilestone, getMilestones |
 | name | String | The name of the milestone | getMilestone, getMilestones, addMilestone |
 | description | String | The description of the milestone | getMilestone, getMilestones, addMilestone |
-| dueOn | Timestamp | The due date/time of the milestone (as UNIX timestamp) | getMilestone, getMilestones, addMilestone |
+| dueOn | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp'>Timestamp</a> | The due date/time of the milestone (as UNIX timestamp) | getMilestone, getMilestones, addMilestone |
 | parentId | Int | The ID of the parent milestone the milestone belongs to (if any) (available since TestRail 5.3) | getMilestone, getMilestones, addMilestone, updateMilestone |
-| startOn | Timestamp | The scheduled start date/time of the milestone (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones, addMilestone, updateMilestone |
+| startOn | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp'>Timestamp</a> | The scheduled start date/time of the milestone (as UNIX timestamp) (available since TestRail 5.3) | getMilestone, getMilestones, addMilestone, updateMilestone |
 | isCompleted | Boolean | True if the milestone is marked as completed and false otherwise | getMilestone, getMilestones, updateMilestone |
 | isStarted | Boolean | True if the milestone is marked as started and false otherwise (available since TestRail 5.3) | getMilestone, getMilestones, updateMilestone |
 
