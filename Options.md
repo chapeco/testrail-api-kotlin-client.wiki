@@ -11,7 +11,7 @@ Some custom field types have different options. “is_required” (boolean) is c
 | items | String | Special option for dropdowns; Create a list of items available in a dropdown field; e.g. "1, First\n2, Second" |
 | defaultValue | String | Default value the custom field is set to |
 | isRequired | Boolean | Whether this field will be required to be filled in or not |
-| format | Format | Special option for text |
+| format | <a href=''>Format</a> | Special option for text |
 | hasExpected | Boolean | True if Step field has an expected value field set |
 | hasActual | Boolean | True if Step field has an actual value field set |
 | rows | Int | Special option for text; specifies the initial size of the field when the user loads a form |
