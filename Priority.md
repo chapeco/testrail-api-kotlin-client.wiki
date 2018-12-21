@@ -4,11 +4,11 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| id | Int | TODO | TODO |
-| isDefault | Boolean | TODO | TODO |
-| name | String | TODO | TODO |
-| priority | Int | TODO | TODO |
-| shortName | String | TODO | TODO |
+| id | Int | The unique ID of the priority | getPriorities |
+| isDefault | Boolean | True for the default priority and false otherwise | getPriorities |
+| name | String | The name of the priority | getPriorities |
+| priority | Int | Determines the order of the priorities | getPriorities |
+| shortName | String | The shortened name of the priority | getPriorities |
 
 ## Methods
 
@@ -20,22 +20,16 @@
 
 ##### Description:
 
-
-
-##### Parameters:
-
-| Name | Type | Description | Required |
-| --- | ---|  --- | --- |
-|  |  |  |  |
+Returns a list of available priorities.
 
 ##### Returns:
 
-- []()
+- List<[Priority](#overview)\>
 
 ##### Example:
 
 ```
-
+val somePrioritiesList = Priority().getPriorities()
 ```
 
 &nbsp;
