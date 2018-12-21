@@ -8,7 +8,7 @@ A configuration can be anything you need to test your project against, such as d
 | --- | --- | --- | --- |
 | <div id=projectid>projectId</div> | Int | The ID of the project the configuration is associated with | getConfigs, addConfigGroup |
 | <div id=groupid>groupId</div> | Int | The ID of the configuration group the configuration is associated with | getConfigs, addConfig, updateConfigGroup, deleteConfigGroup |
-| configs | List<Configuration\> | List of configurations contained in a configuration group | getConfigs |
+| configs | List<[Configuration](#overview)\> | List of configurations contained in a configuration group | getConfigs |
 | <div id=id>id</div> | Int | Unique ID of the configuration/configuration group | getConfigs, updateConfig, deleteConfig |
 | <div id=name>name</div> | String | Name of the configuration/configuration group | getConfigs, addConfigGroup, addConfig, updateConfigGroup, updateConfig |
 
@@ -32,7 +32,7 @@ Returns a list of available configurations, grouped by configuration groups (req
 
 ##### Returns:
 
-- [List<Configuration\>](#overview)
+- List<[Configuration](#overview)\>
 
 ##### Example:
 
@@ -60,7 +60,7 @@ Creates a new configuration group (requires TestRail 5.2 or later).
 
 ##### Returns:
 
-[Configuration](#overview)
+- [Configuration](#overview)
 
 ##### Example:
 
@@ -85,7 +85,7 @@ Creates a new configuration (requires TestRail 5.2 or later).
 
 ##### Returns:
 
-[Configuration](#overview)
+- [Configuration](#overview)
 
 ##### Example:
 
@@ -109,7 +109,7 @@ Updates an existing configuration group (requires TestRail 5.2 or later).
 
 ##### Returns:
 
-[Configuration](#overview)
+- [Configuration](#overview)
 
 ##### Example:
 
@@ -133,7 +133,7 @@ Updates an existing configuration (requires TestRail 5.2 or later).
 
 ##### Returns:
 
-[Configuration](#overview)
+- [Configuration](#overview)
 
 ##### Example:
 

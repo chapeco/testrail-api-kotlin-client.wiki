@@ -6,4 +6,4 @@ List wrapper object for Result object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| results | List<Result\> | List of Results |
+| results | List<<a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Result'>Result</a>\> | List of Results |

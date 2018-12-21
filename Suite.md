@@ -4,7 +4,7 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| completedOn | Timestamp | The date/time when the test suite was closed (as UNIX timestamp) (added with TestRail 4.0) | getSuite, getSuites |
+| completedOn | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Timestamp'>Timestamp</a> | The date/time when the test suite was closed (as UNIX timestamp) (added with TestRail 4.0) | getSuite, getSuites |
 | id | Int | The unique ID of the test suite | getSuite, getSuites, updateSuite, deleteSuite |
 | isBaseline | Boolean | True if the test suite is a baseline test suite and false otherwise (added with TestRail 4.0) | getSuite, getSuites |
 | isCompleted | Boolean | True if the test suite is marked as completed/archived and false otherwise (added with TestRail 4.0) | getSuite, getSuites |

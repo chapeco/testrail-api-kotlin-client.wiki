@@ -25,13 +25,13 @@ TestRail currently supports custom fields for two entities, namely for test case
 | isActive | Boolean | TODO | TODO |
 | statusId | Int | TODO | TODO |
 | isSystem | Boolean | TODO | TODO |
-| type | Type | The type identifier for the new custom field  | TODO |
+| type | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type'>Type</a> | The type identifier for the new custom field  | TODO |
 | name | String | The name for new the custom field; When creating new custom fields, use simple names without the “custom_” prefix since this will be added automatically. | TODO |
 | label | String | The label for the new custom field | TODO |
 | description | String | The description for the new custom field | TODO |
 | includeAll | Boolean | Set flag to true if you want the new custom field included for all templates. Otherwise (false) specify the ID's of templates to be included as the next parameter (template_ids) | TODO |
 | templateIds | List<Int\> | ID's of templates new custom field will apply to if include_all is set to false | TODO |
-| configs | List<Config\> | An object wrapped in an array with two default keys, 'context' and 'options' | TODO |
+| configs | List<<a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Config'>Config</a>\> | An object wrapped in an array with two default keys, 'context' and 'options' | TODO |
 
 ## Methods
 
@@ -47,7 +47,7 @@ Returns a list of available test case custom fields.
 
 ##### Returns:
 
-- [List<CaseField\>](#overview)
+- List<[CaseField](#overview)\>
 
 ##### Example:
 
@@ -77,7 +77,7 @@ Creates a new test case custom field.
 | description | String | The description for the new custom field | No |
 | includeAll | Boolean | Set flag to true if you want the new custom field included for all templates. Otherwise (false) specify the ID's of templates to be included as the next parameter (template_ids) | No |
 | templateIds | List<Int\> | ID's of templates new custom field will apply to if include_all is set to false | No |
-| configs | List<Config\> | An object wrapped in an array with two default keys, 'context' and 'options' | No |
+| configs | List<<a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type'>Config</a>\> | An object wrapped in an array with two default keys, 'context' and 'options' | No |
 
 ##### Returns:
 
