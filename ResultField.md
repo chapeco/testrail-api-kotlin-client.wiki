@@ -4,17 +4,17 @@
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| configs | List<Config\> | TODO | TODO |
-| description | String | TODO | TODO |
-| displayOrder | Int | TODO | TODO |
-| id | Int | TODO | TODO |
-| label | String | TODO | TODO |
-| name | String | TODO | TODO |
-| systemName | String | TODO | TODO |
-| typeId | Int | TODO | TODO |
-| isActive | Boolean | TODO | TODO |
-| includeAll | Boolean | TODO | TODO |
-| templateIds | List<Int\> | TODO | TODO |
+| configs | List<[Config](https://github.com/chapeco/testrail-api-kotlin-client/wiki/Config)\> | TODO | getResultFields |
+| description | String | TODO | getResultFields |
+| displayOrder | Int | TODO | getResultFields |
+| id | Int | TODO | getResultFields |
+| label | String | TODO | getResultFields |
+| name | String | TODO | getResultFields |
+| systemName | String | TODO | getResultFields |
+| typeId | Int | TODO | getResultFields |
+| isActive | Boolean | TODO | getResultFields |
+| includeAll | Boolean | TODO | getResultFields |
+| templateIds | List<Int\> | TODO | getResultFields |
 
 ## Methods
 
@@ -26,22 +26,16 @@
 
 ##### Description:
 
-
-
-##### Parameters:
-
-| Name | Type | Description | Required |
-| --- | ---|  --- | --- |
-|  |  |  |  |
+Returns a list of available test result custom fields.
 
 ##### Returns:
 
-- []()
+- List<[ResultField](#overview)\>
 
 ##### Example:
 
 ```
-
+val someResultFieldsList = ResultField().getResultFields()
 ```
 
 &nbsp;
