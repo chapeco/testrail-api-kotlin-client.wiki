@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+Projects are the main organizational unit in TestRail. It is generally recommended to create a TestRail project for every real software project you want to manage within TestRail. All other data such as test suites, runs, test results, milestones etc. are directly associated with a specific project.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |

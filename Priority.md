@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+The priority data type of the case. Default values for this field include: "Critical, High, Medium, Low." This data type is used to indicate the priority of a particular test case has in relation to testing efforts.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
