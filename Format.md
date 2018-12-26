@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+Special option field for Text [Type](https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type).
+
 ## Fields
 
 - <b>Markdown</b>
