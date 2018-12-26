@@ -32,9 +32,11 @@ COMMENTS:
 		<ul>
 			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Config">Config</a></li>
 			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Context">Context</a></li>
+			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Format">Format</a></li>
 			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Options">Options</a></li>
 			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Results">Results</a></li>
 			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Step">Step</a></li>
+			<li><a href="https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type">Type</a></li>
 		</ul>
 	</ul>
 </ul>
