@@ -15,23 +15,23 @@ TestRail currently supports custom fields for two entities, namely for test case
 
 | Name | Type | Description | Request Methods |
 | --- | --- | --- | --- |
-| id | Int | The unique ID of the case field | TODO |
-| systemName | String | The unique name of this field in the database. Should be all lower case, no spaces. Please note: this name cannot be changed later. | TODO |
-| entityId | Int | The ID of the entity (test case, test result) this field is for | TODO |
-| typeId | Int | The ID of the custom field type | TODO |
-| locationId | Int | TODO | TODO |
-| displayOrder | Int | TODO | TODO |
-| isMulti | Boolean | TODO | TODO |
-| isActive | Boolean | TODO | TODO |
-| statusId | Int | TODO | TODO |
-| isSystem | Boolean | TODO | TODO |
-| type | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type'>Type</a> | The type identifier for the new custom field  | TODO |
-| name | String | The name for new the custom field; When creating new custom fields, use simple names without the “custom_” prefix since this will be added automatically. | TODO |
-| label | String | The label for the new custom field | TODO |
-| description | String | The description for the new custom field | TODO |
-| includeAll | Boolean | Set flag to true if you want the new custom field included for all templates. Otherwise (false) specify the ID's of templates to be included as the next parameter (template_ids) | TODO |
-| templateIds | List<Int\> | ID's of templates new custom field will apply to if include_all is set to false | TODO |
-| configs | List<<a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Config'>Config</a>\> | An object wrapped in an array with two default keys, 'context' and 'options' | TODO |
+| id | Int | The unique ID of the case field | getCaseFields |
+| systemName | String | The unique name of this field in the database. Should be all lower case, no spaces. Please note: this name cannot be changed later. | getCaseFields |
+| entityId | Int | The ID of the entity (test case, test result) this field is for | getCaseFields |
+| typeId | Int | The ID of the custom field type | getCaseFields |
+| locationId | Int | TODO | getCaseFields |
+| displayOrder | Int | TODO | getCaseFields |
+| isMulti | Boolean | TODO | getCaseFields |
+| isActive | Boolean | TODO | getCaseFields |
+| statusId | Int | TODO | getCaseFields |
+| isSystem | Boolean | TODO | getCaseFields |
+| type | <a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Type'>Type</a> | The type identifier for the new custom field  | getCaseFields, addCaseField |
+| name | String | The name for new the custom field; When creating new custom fields, use simple names without the “custom_” prefix since this will be added automatically. | getCaseFields, addCaseField |
+| label | String | The label for the new custom field | getCaseFields, addCaseField |
+| description | String | The description for the new custom field | getCaseFields, addCaseField |
+| includeAll | Boolean | Set flag to true if you want the new custom field included for all templates. Otherwise (false) specify the ID's of templates to be included as the next parameter (template_ids) | getCaseFields, addCaseField |
+| templateIds | List<Int\> | ID's of templates new custom field will apply to if include_all is set to false | getCaseFields, addCaseField |
+| configs | List<<a href='https://github.com/chapeco/testrail-api-kotlin-client/wiki/Config'>Config</a>\> | An object wrapped in an array with two default keys, 'context' and 'options' | getCaseFields, addCaseField |
 
 ## Methods
 
