@@ -1,5 +1,9 @@
 <h2 id=overview>Overview</h2>
 
+A run consists of individual tests for each case that you add. By default, each test has one of five different statuses that are signaled in TestRail by specific colors. You can add a test result and change the status of a test either by clicking the Add Result button on the test page, or by changing it directly on the run page.
+
+This data type encapsulates all the information contained in a test object instance.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
