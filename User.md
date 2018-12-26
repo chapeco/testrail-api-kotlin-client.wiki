@@ -1,6 +1,6 @@
 <h2 id=overview>Overview</h2>
 
-TODO
+Data type for storing information about individual TestRail users that are registered to a particular TestRail environment.
 
 ## Fields
 
