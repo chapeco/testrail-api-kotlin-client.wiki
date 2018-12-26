@@ -6,10 +6,10 @@
 
     Example:
     
-    `val someOptions = Options(format = "markdown")`
+    `val someOptions = Options(format = Format.MARKDOWN)`
     
 - <b>plain</b>
 
     Example:
     
-    `val someOptions = Options(format = "plain")`
+    `val someOptions = Options(format = Format.PLAIN)`
