@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+The data type for the result of a test execution.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
