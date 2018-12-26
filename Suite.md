@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+In TestRail, test cases are organized into test suites. A test suite is a collection of test cases and is often created for specific project modules or areas. How you organize your test suites depends on the size of your project. If you have a lot of test cases for a project module, it is recommended to further break down your test suites and create suites for specific features or functionality. Ideally, a test suite consists of 50-1000 test cases.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
