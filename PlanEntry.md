@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+A test plan entry is a special type of test run that is created from a test plan.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |

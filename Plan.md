@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+A test plan allows you to start multiple test runs at once, either if you have many test suites or if you want to test against multiple configurations (where a configuration can be anything you need to test your project against, such as different operating systems or web browsers).
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
