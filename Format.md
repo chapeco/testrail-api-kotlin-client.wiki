@@ -2,13 +2,13 @@
 
 ## Fields
 
-- <b>markdown</b>
+- <b>Markdown</b>
 
     Example:
     
     `val someOptions = Options(format = Format.MARKDOWN)`
     
-- <b>plain</b>
+- <b>Plain</b>
 
     Example:
     
