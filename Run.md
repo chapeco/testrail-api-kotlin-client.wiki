@@ -1,5 +1,11 @@
 <h2 id=overview>Overview</h2>
 
+When you start a new test run, you can choose to either include all cases of a test suite or select the cases manually. If you include all cases in a test run, new cases that you add to the test suite are also automatically added to the run.
+
+A run consists of individual tests for each case that you add. By default, each test has one of five different statuses that are signaled in TestRail by specific colors.
+
+Once a test run has been completed, you can close it from the run's edit page. Tests of a closed run cannot be edited or changed, making it ideal for archiving test runs. Additionally, if you change any of the associated cases' attributes (such as the expected result), the change won't be applied to the closed and archived run.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
