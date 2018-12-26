@@ -1,5 +1,9 @@
 <h2 id=overview>Overview</h2>
 
+To further organize test cases, test cases of a suite can be grouped into so-called sections. Sections are used to organize test cases into groups to make it easier for testers to identify related cases.
+
+For example, if you use multiple test cases to verify a specific application dialog or web page, these test cases should be grouped in a section. Depending on how complex your project is and how fine-grained your test cases are, a section should ideally consist of 10-50 test cases.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
