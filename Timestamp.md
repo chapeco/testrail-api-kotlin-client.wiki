@@ -14,4 +14,8 @@ Object used to return a Unix timestamp for Requests
 
 ##### Description:
 
+Wrapper for Long toString method.
+
 ##### Returns: 
+
+String

@@ -17,10 +17,18 @@ Structured field to create Timespan for Requests
 
 ##### Description:
 
+Formats the Timespan object into a String that fits the Timespan syntax required by the TestRail API.
+
 ##### Returns:
+
+String - <i>("1d4h26m3s")</i>
 
 #### 2. parseTimespan
 
 ##### Description:
 
+Parse a String value to create a Timespan object.
+
 ##### Returns:
+
+[Timespan](#overview)
