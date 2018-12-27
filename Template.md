@@ -1,5 +1,7 @@
 <h2 id=overview>Overview</h2>
 
+Data type used to store templates of cases.
+
 ## Fields
 
 | Name | Type | Description | Request Methods |
